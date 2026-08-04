@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bankruptcy Prediction Model</title>
+    <link rel="stylesheet" href="./css/style.css">
+  </head>
+  <body>
+    <section class="hero-section">
+      <h1>Bankruptcy Prediction Model</h1>
+      <h3>
+        A bankruptcy prediction model for Ghanaian financial institutions with machine learning models.
+      </h3>
+    </section>
+    <form class="input-container" id="input-form">
+      <h3>COMPLETE THE INPUTS BELOW</h3>
+       <div class="input-label">
+        <label for="total-assets">Total Assets</label>
+        <input type="number" id="total-assets">
+      </div>
+      <div class="input-label">
+        <label for="roa-input">Return On Assets (ROA%) </label>
+        <input type="number" id="roa-input">
+      </div>
+       <div class="input-label">
+        <label for="roe-input">Return On Equities (ROE%) </label>
+        <input type="number" id="roe-input"  >
+      </div>
+       <div class="input-label">
+        <label for="npl-input">Non-performing Loans (NPL%) </label>
+        <input type="number" id="npl-input">
+      </div>
+       <div class="input-label">
+        <label for="car-input">Capital Adequacy Ratio (CAR%) </label>
+        <input type="number" id="car-input">
+      </div>
+       <div class="input-label">
+        <label for="profit-margin">Profit Margin</label>
+        <input type="number" id="profit-margin">
+      </div>
+       <div class="input-label">
+        <label for="debt-ratio">Debt Ratio</label>
+        <input type="number" id="debt-ratio" >
+      </div>
+       <div class="input-label">
+        <label for="net-profit">Net Profit </label>
+        <input type="number" id="net-profit">
+      </div>
+       <div class="input-label">
+        <label for="shareholders-equity">Shareholders Equity</label>
+        <input type="number" id="shareholders-equity">
+      </div>
+
+     
+    </form>
+     <button type="button" id="submit-btn">Run Prediction Model</button>
+    <div class="prediction-modal" id="prediction-modal">
+      <div class="prediction-container" id="prediction-container"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
